@@ -1,0 +1,23 @@
+# Model files (too large for GitHub)
+base_model_original/
+merged_full_model/
+merged_full_model_v2/
+merged_full_model_v3/
+lora_assistant_balanced/
+
+# Keep only the small adapter
+# lora_adapter_only/  # This is small (~1MB), can be pushed
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+*.swp
+
+# Environment
+.env
+venv/
